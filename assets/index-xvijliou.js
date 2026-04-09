@@ -1,0 +1,1 @@
+{"id":"/assets/index-xvijliou.js","path":"/assets/index-xvijliou.js","sha":"9e3614f7c74ba2db05a34ef1a9ef284181896a90","mime_type":"application/javascript","size":576539,"site_id":"a2bc7245-c63f-45e2-9c5b-44c22d499daf","deploy_id":"6817e8f8128f2bd5e6a22b54"}
